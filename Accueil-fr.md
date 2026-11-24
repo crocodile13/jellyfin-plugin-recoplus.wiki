@@ -14,19 +14,19 @@ Pour chaque compte, Reco+ transforme tout ce que le compte a fait (vu, abandonn�
 
 ```mermaid
 flowchart TD
-    A[Historique Jellyfin<br/>favoris, notes] --> S[Signal de chaque titre<br/>aimé / neutre / abandonné]
-    B[Jellyfin Enhanced<br/>avis, titres masqués] --> S
-    C[Seerr<br/>demandes, listes de suivi] --> S
-    S --> G[Goût du compte<br/>profil + titres aimés]
-    M[Métadonnées<br/>genres, mots-clés, personnes…] --> V[Vecteurs de contenu]
+    A["Historique Jellyfin<br/>favoris, notes"] --> S["Signal de chaque titre<br/>aimé / neutre / abandonné"]
+    B["Jellyfin Enhanced<br/>avis, titres masqués"] --> S
+    C["Seerr<br/>demandes, listes de suivi"] --> S
+    S --> G["Goût du compte<br/>profil + titres aimés"]
+    M["Métadonnées<br/>genres, mots-clés, personnes…"] --> V["Vecteurs de contenu"]
     V --> SC
-    G --> SC[Score de chaque candidat<br/>goût, puis bonus réservés]
-    H[Ce que regarde le foyer] --> SC
-    T[TMDb via Seerr<br/>accord, tendances, votes] --> SC
-    SC --> R[Classement<br/>diversité, sagas, titres en tête]
-    R --> RW[Rangées d'accueil<br/>sans doublon]
-    X[Mode étendu : exploration Seerr] --> RW
-    RW --> UI[Accueil, Suggestions,<br/>« Plus comme ceci »]
+    G --> SC["Score de chaque candidat<br/>goût, puis bonus réservés"]
+    H["Ce que regarde le foyer"] --> SC
+    T["TMDb via Seerr<br/>accord, tendances, votes"] --> SC
+    SC --> R["Classement<br/>diversité, sagas, titres en tête"]
+    R --> RW["Rangées d'accueil<br/>sans doublon"]
+    X["Mode étendu : exploration Seerr"] --> RW
+    RW --> UI["Accueil, Suggestions,<br/>Plus comme ceci"]
 ```
 
 ## Les pages

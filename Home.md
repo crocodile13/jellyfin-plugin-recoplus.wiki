@@ -14,19 +14,19 @@ For each account, Reco+ turns everything the account did (watched, abandoned, li
 
 ```mermaid
 flowchart TD
-    A[Jellyfin history<br/>favourites, ratings] --> S[Signal of each title<br/>liked / neutral / abandoned]
-    B[Jellyfin Enhanced<br/>reviews, hidden titles] --> S
-    C[Seerr<br/>requests, watchlists] --> S
-    S --> G[Account taste<br/>profile + liked titles]
-    M[Metadata<br/>genres, keywords, people…] --> V[Content vectors]
+    A["Jellyfin history<br/>favourites, ratings"] --> S["Signal of each title<br/>liked / neutral / abandoned"]
+    B["Jellyfin Enhanced<br/>reviews, hidden titles"] --> S
+    C["Seerr<br/>requests, watchlists"] --> S
+    S --> G["Account taste<br/>profile + liked titles"]
+    M["Metadata<br/>genres, keywords, people…"] --> V["Content vectors"]
     V --> SC
-    G --> SC[Score of each candidate<br/>taste, then reserved bonuses]
-    H[What the household watches] --> SC
-    T[TMDb via Seerr<br/>agreement, trends, votes] --> SC
-    SC --> R[Ranking<br/>diversity, sagas, pinned titles]
-    R --> RW[Home rows<br/>no duplicates]
-    X[Extended mode: Seerr exploration] --> RW
-    RW --> UI[Home screen, Suggestions,<br/>"More like this"]
+    G --> SC["Score of each candidate<br/>taste, then reserved bonuses"]
+    H["What the household watches"] --> SC
+    T["TMDb via Seerr<br/>agreement, trends, votes"] --> SC
+    SC --> R["Ranking<br/>diversity, sagas, pinned titles"]
+    R --> RW["Home rows<br/>no duplicates"]
+    X["Extended mode: Seerr exploration"] --> RW
+    RW --> UI["Home screen, Suggestions,<br/>More like this"]
 ```
 
 ## Pages
