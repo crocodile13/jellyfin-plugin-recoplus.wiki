@@ -42,7 +42,7 @@ It looks for engine settings that would do better on **your** history. Nothing i
 
 The 95 % confidence interval of the gain goes from 0 to +13 points: Reco+ is not worse, but with so little history the size of the gain is uncertain. A variant without the guard rail scored 32 %, only by recommending new arrivals to everyone: rejected.
 
-**Measured design choices** (calibration, cross-validation): personalised diversity +0.8 % (became the default); weighting series by watch time equal to counting episodes; time of day −0.7 to −3.8 % (off); current taste no effect (off); coordinate search: +16 % on the history used to tune it, but **worse** on unseen accounts — the overfitting that cross-validation makes visible.
+**Measured design choices** (calibration, cross-validation): personalised diversity +0.8 % (became the default); weighting series by watch time equal to counting episodes; time of day −0.7 to −3.8 % (off); current taste no effect (off); **plot summaries** as extra content (words of each TMDb overview, measured on the bench at several weights): no gain — held-out titles found in the top 10 went from 25.8 % to 24.2 % at a small weight and 18.2 % at a large one, the TMDb keywords already say what the summary says, so it was dropped; coordinate search: +16 % on the history used to tune it, but **worse** on unseen accounts — the overfitting that cross-validation makes visible.
 
 **Integration bench** (CI): a real Jellyfin (12.2 and 12.4) with ~380 real titles in 14 universes (Ghibli, crime, horror…), 30 simulated accounts with held-out titles, and a real Seerr. Every engine change is compared on this bench before release: held-out titles found, share of the rows within the account's tastes, relevance of each row read by hand.
 
