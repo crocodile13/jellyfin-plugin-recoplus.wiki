@@ -7,7 +7,7 @@
 Les listes sont **précalculées** et servies depuis la mémoire : aucune page de Jellyfin n'attend Reco+.
 
 - **Un compte** est recalculé quand son activité se calme : 2 minutes sans nouvelle fin de lecture, marquage, favori ou note (chaque action repousse le recalcul, pour regrouper un marathon), et au plus une fois toutes les 15 minutes.
-- **Tous les comptes** (calcul complet, tâche planifiée avec avancement visible) : après des ajouts à la bibliothèque, nouveaux épisodes compris (au plus une fois par heure), au démarrage si aucun compte n'a encore de liste, ou à la main (« Recalculer maintenant »). Pas de calcul nocturne par défaut.
+- **Tous les comptes** (calcul complet, tâche planifiée avec avancement visible) : après des ajouts à la bibliothèque, nouveaux épisodes compris (au plus une fois par heure), au démarrage si aucun compte n'a encore de liste, ou à la main (« Recalculer maintenant »). Pas de calcul nocturne par défaut. Une demande faite pendant un calcul complet attend sa fin et part juste après : des réglages récents ne sont jamais perdus.
 - Enregistrer des réglages ou appliquer un calibrage ne recalcule pas tout seul : « Recalculer maintenant », sinon chaque compte prend les nouveaux réglages à sa prochaine activité.
 
 ## 2. Comment se déroule un calcul complet

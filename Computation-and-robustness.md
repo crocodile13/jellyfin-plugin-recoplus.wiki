@@ -7,7 +7,7 @@
 Lists are **precomputed** and served from memory: no Jellyfin page waits for Reco+.
 
 - **One account** is recomputed once its activity calms down: 2 minutes without a new playback end, watched mark, favourite or rating (each action postpones it, to group a binge), and at most once every 15 minutes.
-- **All accounts** (full computation, scheduled task with visible progress): after library additions, new episodes included (at most once an hour), at start-up if no account has a list yet, or by hand ("Recompute now"). No nightly run by default.
+- **All accounts** (full computation, scheduled task with visible progress): after library additions, new episodes included (at most once an hour), at start-up if no account has a list yet, or by hand ("Recompute now"). No nightly run by default. A request made while a full computation is running waits and runs right after it, so recent settings are never lost.
 - Saving settings or applying a calibration does not recompute by itself: "Recompute now", otherwise each account picks up the new settings at its next activity.
 
 ## 2. How a full computation runs

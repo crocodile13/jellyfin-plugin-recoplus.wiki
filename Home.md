@@ -2,7 +2,7 @@
 
 # Reco+: how the recommendations work
 
-This wiki explains **exactly** how Reco+ chooses what to propose to each account, from reading the history to the cards on the home screen. It describes version 1.1; the values quoted are the defaults (almost all adjustable, Engine or Extended mode tab).
+This wiki explains **exactly** how Reco+ chooses what to propose to each account, from reading the history to the cards on the home screen. It describes version 1.1.1; the values quoted are the defaults (almost all adjustable, Engine or Extended mode tab).
 
 To install and configure the plugin, see the [README](https://github.com/crocodile13/jellyfin-plugin-recoplus/blob/main/README.md).
 
