@@ -9,7 +9,7 @@ With the [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-plugin-
 | Row | What it looks for |
 |---|---|
 | **For you** | the top of the account's ranking: pinned titles, then its best titles |
-| **Trending**, **Popular**, **Upcoming** (with Seerr) | TMDb's current lists, ordered by an adjustable blend of TMDb's order and the account's taste (see below) |
+| **Trending**, **Most popular of all time**, **New releases**, **Upcoming** (with Seerr) | TMDb's current lists, ordered by an adjustable blend of TMDb's order and the account's taste (see below) |
 | **New for you** | recent arrivals **that** rank in the account's top quarter by taste: a quiet month does not fill it with anything |
 | **Because you liked X** (1 to 3) | around a title the account watched and liked (most liked and recent first, never two from the same saga): the titles that resemble it most. Fewer than 6 close titles: the row is empty |
 | **Movies for you**, **Series for you** | the rest of the ranking, split by default (merged: "More for you") |
@@ -22,12 +22,21 @@ Each row can show movies and series, movies only, series only, or be **split int
 
 ## 3. Current lists (with Seerr)
 
-At each full computation, Reco+ reads TMDb's trending (this week or today), popular and upcoming lists, movies and series (40 of each, cached 6 hours).
+At each full computation, Reco+ reads TMDb's trending (this week or today), the most voted titles of all time, new releases and upcoming lists, movies and series (40 of each, more with renewal, cached 6 hours). Trending follows the moment; "Most popular of all time" brings safe bets the account has not watched yet. Every original language is read (an earlier version only read titles in the server's language).
 
 - Each account only sees what it has not watched.
 - Order: `0` = TMDb's order, `1` = the account's taste alone, a blend in between ("share of taste in the order").
+- **Renewal every day** (0 to 1, per list; 0.6 for the most popular of all time, 0.3 for the others): each day a new draw among the titles read, the best placed coming out most often and those further down now and then; the same list all day long (the draw depends on the day, the account and the row). 0 = fixed order.
+- A title already watched never appears, unless the option "also offer a title watched a very long time ago" is on (off by default; 3 years): watched to the end, never abandoned or hidden.
 - Outside the library, only what matters and suits the account: minimum TMDb popularity and votes, and a **minimum taste** (the title must rank, for this account, at least as well as an adjustable share of its library). "Upcoming": the most anticipated.
 - The trend also enters the **popularity bonus** of every row (see [The score](The-score)).
+
+**New releases** leans little on the account's taste (30 % by default): it shows what has just come out **in the account's country** (60 days by default), in theaters, digital or TV, movies and series, from the library and from TMDb. A title out in the United States but not yet in France is not "new" for a French account.
+
+- **Country of each account**: chosen by me (administrator) for everyone, or by each account on its Reco+ page (Plugin Pages), or detected automatically from the browser time zone, the browser and Jellyfin interface languages, the usual subtitle languages, and a little from the audio languages (many people watch in the original version) and the server's language. Nothing found: the fallback country, otherwise the country of the server's metadata, otherwise the United States. No IP address is used.
+- **International**: every release counts, at its main date. **Several countries** (for example `FR, BE, CH`): the earliest release among them.
+- **Votes**: a film a few days old has almost no TMDb votes yet (median 9 for films under a month, from a survey of 2,800 titles). The minimum number of votes (20 by default) grows over the first 30 days, and the rating is weighed against a neutral prior (6.8, worth 10 votes): 8/10 on 3 votes does not beat 7.5/10 on 400.
+- The country also slightly lifts titles from familiar origins in every row (see *Title origin* in [The score](The-score)).
 
 ## 4. Content of each row
 

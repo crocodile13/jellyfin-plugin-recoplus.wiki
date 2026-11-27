@@ -27,7 +27,7 @@ Pendant **45 jours** après leur arrivée, et au plus **3 titres**, avant le res
 - pour une série aimée mais pas vue ici : seulement des épisodes diffusés récemment ;
 - le volet suivant d'une saga dont les précédents ont été vus.
 
-Jamais un titre demandé (voir [Le score](Le-score-fr#5-titres-demandés)). Les filtres des listes s'appliquent aussi.
+Et avant tout, 3 jours par défaut : un titre que le compte a **demandé** et qui vient d'arriver dans la bibliothèque (en tête de « Pour toi », des suggestions lues par les bandeaux comme Media Bar Enhanced, ou des deux : réglable ; 0 = jamais). Ensuite il est classé comme n'importe quel titre. Un titre demandé pas encore arrivé, ou seulement mis en liste de suivi, n'est jamais en tête. Les filtres des listes s'appliquent aussi.
 
 ## 4. Présentation (onglet Listes)
 

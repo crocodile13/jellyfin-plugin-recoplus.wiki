@@ -27,7 +27,7 @@ For **45 days** after arriving, and at most **3 titles**, ahead of the rest:
 - for a series liked but not watched here: only episodes aired recently;
 - the next part of a saga whose earlier parts were watched.
 
-Never a requested title (see [The score](The-score#5-requested-titles)). The list filters apply too.
+And first of all, for 3 days by default: a title the account **requested** that has just arrived in the library (at the top of "For you", of the suggestions read by banners such as Media Bar Enhanced, or both: adjustable; 0 = never). Afterwards it is ranked like any other title. A title requested but not arrived yet, or only watchlisted, is never pinned. The list filters apply too.
 
 ## 4. Presentation (Lists tab)
 

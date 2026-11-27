@@ -11,8 +11,11 @@ taste = 1.0 × overall tastes
       + 2.0 × closest liked title
       + 0.3 × watched together
       − 0.6 × similarity to abandons
+      + 0.1 × title origin
       (+ current taste, + time of day: off by default)
 ```
+
+**Title origin** (language and country of production): how familiar the account is with them — the share of its liked titles from that origin, plus at first 2 virtual titles in the language and from the country of the account (see the country in [Home rows](Home-rows)). Each title takes its most familiar origin, compared with the average of the candidates: a French comedy rises a little for a French account, a drama from a country it never watches drops a little, and an account that loves Korean series keeps them in front. International mode: no country favoured, only what the account watches. I chose to switch it on with a cautious weight: on the test bench (simulated accounts, all French), 0.3 lowered the share of tastes in the top 10, 0.1 keeps it and serves the francophile account much better. Not yet measured on real histories.
 
 The ingredients are described in [Similarity between titles](Similarity-between-titles). The closest liked title has the strongest weight (2.0): extending a specific taste works better than matching an average.
 
@@ -58,7 +61,7 @@ It loses at most 40 % of its score, gradually, then recovers it over time. Openi
 A title requested in Seerr (or watchlisted) and never watched:
 
 - is scored **without its own request** (otherwise it would perfectly resemble itself);
-- is shown in **no row** for one half-life (21 days) after the request or after it arrives in the library: the account already knows it wants it;
+- is shown in **no row** for one half-life (21 days) after the request: the account already knows it wants it. Once it **arrives in the library**, it goes to the top for a few days (see [From score to list](From-score-to-list)), then is ranked like any other title;
 - then comes back gradually: its score is multiplied by `1 − ½^(age / 21 days)`. An old forgotten request that fits the tastes may resurface.
 
 ## 6. New accounts

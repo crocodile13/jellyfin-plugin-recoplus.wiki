@@ -9,7 +9,7 @@ Avec le plugin [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-p
 | Rangée | Ce qu'elle cherche |
 |---|---|
 | **Pour toi** | la tête du classement du compte : titres en tête, puis ses meilleurs titres |
-| **Tendances**, **Populaires**, **À venir** (avec Seerr) | les listes TMDb du moment, ordonnées selon un mélange réglable de l'ordre TMDb et du goût du compte (voir plus bas) |
+| **Tendances**, **Les plus populaires de tous les temps**, **Nouvelles sorties**, **À venir** (avec Seerr) | les listes TMDb du moment, ordonnées selon un mélange réglable de l'ordre TMDb et du goût du compte (voir plus bas) |
 | **Nouveautés pour toi** | les titres arrivés récemment **et** dans le premier quart du compte par goût : un mois calme ne la remplit pas de n'importe quoi |
 | **Parce que tu as aimé X** (1 à 3) | autour d'un titre que le compte a regardé et aimé (les plus aimés et récents d'abord, jamais deux de la même saga) : les titres qui lui ressemblent le plus. Moins de 6 titres proches : la rangée est vide |
 | **Films pour toi**, **Séries pour toi** | la suite du classement, séparée par défaut (réunie : « Plus pour toi ») |
@@ -22,12 +22,21 @@ Chaque rangée se règle en films et séries, films seulement, séries seulement
 
 ## 3. Listes du moment (avec Seerr)
 
-À chaque calcul complet, Reco+ lit les tendances TMDb (de la semaine ou du jour), les titres populaires et les prochaines sorties, films et séries (40 de chaque, en cache 6 heures).
+À chaque calcul complet, Reco+ lit les tendances TMDb (de la semaine ou du jour), les titres les plus votés de tous les temps, les nouvelles sorties et les prochaines sorties, films et séries (40 de chaque, plus avec le renouvellement, en cache 6 heures). Les tendances suivent le moment ; « Les plus populaires de tous les temps » apporte des valeurs sûres que le compte n'a pas encore vues. Toutes les langues d'origine sont lues (une version précédente ne lisait que celle du serveur).
 
 - Chaque compte n'y voit que ce qu'il n'a pas vu.
 - Ordre : `0` = l'ordre TMDb, `1` = le goût du compte seul, entre les deux un mélange (réglage « part du goût dans l'ordre »).
+- **Renouvellement chaque jour** (0 à 1, par liste ; 0,6 pour les plus populaires de tous les temps, 0,3 pour les autres) : chaque jour un nouveau tirage parmi les titres lus, les mieux placés sortant le plus souvent et ceux du fond de temps en temps ; la même liste toute la journée (le tirage dépend du jour, du compte et de la rangée). 0 = ordre fixe.
+- Un titre déjà vu n'y apparaît jamais, sauf avec l'option « proposer aussi un titre vu il y a très longtemps » (coupée par défaut ; 3 ans) : vu jusqu'au bout, jamais abandonné ni masqué.
 - Hors bibliothèque, seulement ce qui compte et convient au compte : popularité et votes TMDb minimums, et un **goût minimal** (le titre doit se classer, pour ce compte, au moins aussi bien qu'une part réglable de sa bibliothèque). « À venir » : les plus attendus.
 - La tendance entre aussi dans le **bonus de popularité** de toutes les rangées (voir [Le score](Le-score-fr)).
+
+**Nouvelles sorties** s'appuie peu sur le goût du compte (30 % par défaut) : elle montre ce qui vient de sortir **dans le pays du compte** (60 jours par défaut), en salle, en numérique ou à la télévision, films et séries, de la bibliothèque et de TMDb. Un titre sorti aux États-Unis mais pas encore en France n'est pas « nouveau » pour un compte français.
+
+- **Pays de chaque compte** : choisi par moi (administrateur) pour tous, ou par chaque compte sur sa page Reco+ (Plugin Pages), ou détecté tout seul d'après le fuseau horaire du navigateur, les langues du navigateur et de l'interface Jellyfin, les langues de sous-titres habituelles, et un peu les langues audio (beaucoup regardent en VO) et la langue du serveur. Rien de trouvé : le pays de repli, sinon le pays des métadonnées du serveur, sinon les États-Unis. Aucune adresse IP n'est utilisée.
+- **International** : toutes les sorties comptent, à leur date principale. **Plusieurs pays** (par exemple `FR, BE, CH`) : la plus tôt d'entre eux.
+- **Votes** : un film de quelques jours n'a presque pas encore de votes TMDb (9 en médiane pour les films de moins d'un mois, d'après un relevé de 2 800 titres). Le minimum de votes (20 par défaut) monte sur les 30 premiers jours, et la note est pesée contre un a priori neutre (6,8, valant 10 votes) : 8/10 sur 3 votes ne passe pas devant 7,5/10 sur 400.
+- Le pays fait aussi remonter un peu, dans toutes les rangées, les titres d'origine familière (voir *Origine du titre* dans [Le score](Le-score-fr)).
 
 ## 4. Contenu de chaque rangée
 

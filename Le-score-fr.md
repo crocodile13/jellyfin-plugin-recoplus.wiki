@@ -11,8 +11,11 @@ goût = 1,0 × goûts d'ensemble
      + 2,0 × titre aimé le plus proche
      + 0,3 × vus ensemble
      − 0,6 × ressemblance aux abandons
+     + 0,1 × origine du titre
      (+ goût du moment, + heure de la journée : coupés par défaut)
 ```
+
+**Origine du titre** (langue et pays de production) : la familiarité du compte avec elle — la part de ses titres aimés de cette origine, plus au départ 2 titres fictifs dans la langue et du pays du compte (voir le pays dans [Rangées d'accueil](Rangees-d-accueil-fr)). Chaque titre prend son origine la plus familière, comparée à la moyenne des candidats : une comédie française remonte un peu pour un compte français, un drame d'un pays dont il ne regarde rien descend un peu, et un compte qui aime les séries coréennes les garde devant. Mode international : aucun pays favorisé, seulement ce que le compte regarde. J'ai choisi de l'activer avec un poids prudent : sur le banc de test (comptes simulés, tous français), 0,3 faisait baisser la part des goûts dans le top 10, 0,1 la garde et sert bien mieux le compte francophile. Pas encore mesuré sur de vrais historiques.
 
 Les ingrédients sont décrits dans [Ressemblance entre titres](Ressemblance-entre-titres-fr). Le poids du titre le plus proche (2,0) est le plus fort : prolonger un goût précis rend mieux que coller à une moyenne.
 
@@ -58,7 +61,7 @@ Il perd au plus 40 % de son score, progressivement, puis le récupère avec le t
 Un titre demandé dans Seerr (ou mis en liste de suivi) et jamais regardé :
 
 - est noté **sans sa propre demande** (sinon il se ressemblerait parfaitement à lui-même) ;
-- n'est montré dans **aucune rangée** pendant une demi-vie (21 jours) après la demande ou après son arrivée dans la bibliothèque : le compte sait déjà qu'il le veut ;
+- n'est montré dans **aucune rangée** pendant une demi-vie (21 jours) après la demande : le compte sait déjà qu'il le veut. Une fois **arrivé dans la bibliothèque**, il passe quelques jours en tête (voir [Du score à la liste](Du-score-a-la-liste-fr)), puis il est classé comme n'importe quel titre ;
 - revient ensuite progressivement : son score est multiplié par `1 − ½^(âge / 21 jours)`. Une vieille demande oubliée qui colle aux goûts peut refaire surface.
 
 ## 6. Nouveau compte
