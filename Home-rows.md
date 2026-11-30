@@ -18,7 +18,7 @@ With the [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-plugin-
 
 **Turning a row off** (checkbox at the start of its line, Home tab): it no longer exists. It is neither computed nor read from TMDb (except trending when it counts in popularity), its titles go to the following rows, and it leaves HSS's list at the next Jellyfin restart (until then it is empty, so hidden). Its settings, in Reco+ and in HSS, are kept for its return. “For you” can be turned off too: hidden or off, it no longer reserves its titles, and the ranking continuation starts at the account's first title.
 
-**Suggestions and banners** (Media Bar Enhanced…): they read the section chosen in the General tab (by default “For you” for suggestions, the “Because you liked” categories for the movies' Suggestions tab), or Jellyfin. That section is computed for them alone, as if it were the only row, even when off on the home screen: library titles only.
+**Suggestions and banners** (Media Bar Enhanced…): they read the section chosen in the General tab (by default “For you” for suggestions, the “Because you liked” categories for the movies' Suggestions tab), or Jellyfin. That section is computed for them alone, as if it were the only row, even when off on the home screen: library titles only. On top: with “For you” and the “Because you liked” categories, new episodes, the next part of a saga and a request that just arrived, as on the home screen; with another section, only a request that just arrived (a new episode does not get past the filters of a section that did not pick it).
 
 ## 2. Custom sections and priority order
 
