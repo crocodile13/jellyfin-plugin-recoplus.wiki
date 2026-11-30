@@ -20,11 +20,24 @@ With the [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-plugin-
 
 **Suggestions and banners** (Media Bar Enhanced…): they read the section chosen in the General tab (by default “For you” for suggestions, the “Because you liked” categories for the movies' Suggestions tab), or Jellyfin. That section is computed for them alone, as if it were the only row, even when off on the home screen: library titles only.
 
-## 2. Movies, series, or both
+## 2. Custom sections and priority order
+
+**Add a section** (Home tab): a section entirely to your liking, which joins the HSS rows like the others (ticked once in its table and for the accounts that have their own choice; deleted, it leaves it). The rows above are preset versions of it.
+
+- **Where its titles come from**: the account's ranking (all its possible titles, from most to least to its taste), the library's new arrivals (added within N days), or a current list (with Seerr).
+- **Movies, series, both, or two rows**; **content**: library, outside the library (same filters), or mixed.
+- **Filters**: genres (at least one), excluded genres, Jellyfin libraries, years, minimum audience rating, production countries, original language, studios or networks, people, tags or keywords. Your library's values are offered.
+- **Order**: the account's taste, recently added or released, best rated, or daily shuffle; its own **size** or the rows' size.
+
+**Priority order**: when a title would suit several sections, the first one in the list takes it, the following ones choose among what is left. By default, the order above, your sections just before the ranking continuation. The display order stays HSS's.
+
+Suggestions and movie recommendations (General tab) can read a custom section like a preset row.
+
+## 3. Movies, series, or both
 
 Each row can show movies and series, movies only, series only, or be **split into two rows** (each with its title). On Save, Reco+ updates each account's HSS home screen: where the row was shown, its two halves take its place (and the other way round when merged back).
 
-## 3. Current lists (with Seerr)
+## 4. Current lists (with Seerr)
 
 At each full computation, Reco+ reads TMDb's trending (this week or today), the most voted titles of all time, new releases and upcoming lists, movies and series (40 of each, more with renewal, cached 6 hours). Trending follows the moment; "Most popular of all time" brings safe bets the account has not watched yet. Every original language is read (an earlier version only read titles in the server's language).
 
@@ -42,11 +55,11 @@ At each full computation, Reco+ reads TMDb's trending (this week or today), the 
 - **Votes**: a film a few days old has almost no TMDb votes yet (median 9 for films under a month, from a survey of 2,800 titles). The minimum number of votes (100 by default, the most-voted quarter of films released one to two months ago; a quarter of it for a series) grows over the first 30 days, and the rating is weighed against a neutral prior (6.8, worth 10 votes): 8/10 on 3 votes does not beat 7.5/10 on 400.
 - The country also slightly lifts titles from familiar origins in every row (see *Title origin* in [The score](The-score)).
 
-## 4. Content of each row
+## 5. Content of each row
 
 Each row can show the library only, titles outside the library only (Seerr), or both mixed. See [Extended mode](Extended-mode) for how outside titles are found and placed. The server composes each row; the home-screen script applies that composition, and the row keeps its size.
 
-## 5. Why this title
+## 6. Why this title
 
 On the page of a title opened **from a Reco+ row**, a discreet grey line says why it was proposed:
 
@@ -55,11 +68,11 @@ On the page of a title opened **from a Reco+ row**, a discreet grey line says wh
 
 Nothing on the home cards, nothing when the title is opened from elsewhere. **No reason rather than a vague or wrong one.**
 
-## 6. Without Home Screen Sections
+## 7. Without Home Screen Sections
 
 The rows do not exist; Reco+ still replaces Jellyfin's suggestions, "More like this" and the movies Suggestions tab. Titles outside the library then get their own row, below the first one of the home screen.
 
-## 7. TV apps
+## 8. TV apps
 
 Titles outside the library only exist in the web client (they are added by the script). TV apps see the rows with library titles only.
 

@@ -20,11 +20,24 @@ Avec le plugin [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-p
 
 **Suggestions et bandeaux** (Media Bar Enhanced…) : ils lisent la section choisie dans l'onglet Général (par défaut « Pour toi » pour les suggestions, les catégories « Parce que tu as aimé » pour l'onglet Suggestions des films), ou Jellyfin. Cette section est calculée pour eux seuls, comme si elle était la seule rangée, même coupée sur l'accueil : uniquement des titres de la bibliothèque.
 
-## 2. Films, séries, ou les deux
+## 2. Sections personnalisées et ordre de priorité
+
+**Ajouter une section** (onglet Accueil) : une section entièrement à votre goût, qui rejoint les rangées de HSS comme les autres (cochée une fois dans son tableau et chez les comptes qui ont leur propre choix ; supprimée, elle en sort). Les rangées ci-dessus en sont des versions préréglées.
+
+- **D'où viennent ses titres** : le classement du compte (tous ses titres possibles, du plus au moins à son goût), les nouveautés de la bibliothèque (arrivées depuis N jours), ou une liste du moment (avec Seerr).
+- **Films, séries, les deux, ou deux rangées** ; **contenu** : bibliothèque, hors bibliothèque (mêmes filtres), ou mélange.
+- **Filtres** : genres (au moins un), genres exclus, bibliothèques Jellyfin, années, note du public minimale, pays de production, langue originale, studios ou chaînes, personnes, étiquettes ou mots-clés. Les valeurs de votre bibliothèque sont proposées.
+- **Ordre** : goût du compte, arrivés ou sortis récemment, mieux notés, ou hasard du jour ; **taille** propre ou celle des rangées.
+
+**Ordre de priorité** : quand un titre conviendrait à plusieurs sections, la première de la liste le prend, les suivantes choisissent parmi ce qui reste. Par défaut, l'ordre ci-dessus, vos sections juste avant la suite du classement. L'ordre d'affichage, lui, reste celui de HSS.
+
+Les suggestions et les recommandations de films (onglet Général) peuvent lire une section personnalisée comme une rangée préréglée.
+
+## 3. Films, séries, ou les deux
 
 Chaque rangée se règle en films et séries, films seulement, séries seulement, ou **en deux rangées** (chacune son titre). À l'enregistrement, Reco+ met à jour l'accueil HSS de chaque compte : là où la rangée était montrée, ses deux moitiés prennent sa place (et l'inverse quand on la réunit).
 
-## 3. Listes du moment (avec Seerr)
+## 4. Listes du moment (avec Seerr)
 
 À chaque calcul complet, Reco+ lit les tendances TMDb (de la semaine ou du jour), les titres les plus votés de tous les temps, les nouvelles sorties et les prochaines sorties, films et séries (40 de chaque, plus avec le renouvellement, en cache 6 heures). Les tendances suivent le moment ; « Les plus populaires de tous les temps » apporte des valeurs sûres que le compte n'a pas encore vues. Toutes les langues d'origine sont lues (une version précédente ne lisait que celle du serveur).
 
@@ -42,11 +55,11 @@ Chaque rangée se règle en films et séries, films seulement, séries seulement
 - **Votes** : un film de quelques jours n'a presque pas encore de votes TMDb (9 en médiane pour les films de moins d'un mois, d'après un relevé de 2 800 titres). Le minimum de votes (100 par défaut, le quart le plus voté des films sortis depuis un à deux mois ; le quart pour une série) monte sur les 30 premiers jours, et la note est pesée contre un a priori neutre (6,8, valant 10 votes) : 8/10 sur 3 votes ne passe pas devant 7,5/10 sur 400.
 - Le pays fait aussi remonter un peu, dans toutes les rangées, les titres d'origine familière (voir *Origine du titre* dans [Le score](Le-score-fr)).
 
-## 4. Contenu de chaque rangée
+## 5. Contenu de chaque rangée
 
 Chaque rangée peut montrer la bibliothèque seule, des titres hors bibliothèque seuls (Seerr), ou les deux mélangés. Voir [Mode étendu](Mode-etendu-fr) pour la façon dont les titres hors bibliothèque sont trouvés et placés. Le serveur compose chaque rangée ; le script de l'accueil applique cette composition, et la rangée garde sa taille.
 
-## 5. Pourquoi ce titre
+## 6. Pourquoi ce titre
 
 Sur la fiche d'un titre ouvert **depuis une rangée Reco+**, une ligne grise discrète dit pourquoi il est proposé :
 
@@ -55,11 +68,11 @@ Sur la fiche d'un titre ouvert **depuis une rangée Reco+**, une ligne grise dis
 
 Rien sur les cartes de l'accueil, rien quand le titre est ouvert d'ailleurs. **Aucune raison plutôt qu'une raison vague ou fausse.**
 
-## 6. Sans Home Screen Sections
+## 7. Sans Home Screen Sections
 
 Les rangées n'existent pas ; Reco+ remplace quand même les suggestions de Jellyfin, « Plus comme ceci » et l'onglet Suggestions des films. Les titres hors bibliothèque ont alors leur propre rangée, sous la première de l'accueil.
 
-## 7. Applications TV
+## 8. Applications TV
 
 Les titres hors bibliothèque n'existent que dans le client web (ils sont ajoutés par le script). Les applications TV voient les rangées avec les titres de la bibliothèque seulement.
 
