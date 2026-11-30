@@ -19,7 +19,7 @@ Les listes sont **précalculées** et servies depuis la mémoire : aucune page d
 5. Chaque compte **en parallèle** (la moitié des cœurs par défaut) : candidats, score, classement, rangées, titres hors bibliothèque et composition des rangées.
 6. Écriture des listes (fichier temporaire puis renommage : jamais de fichier à moitié écrit).
 
-Mémoire bornée partout (index, caches) : un serveur modeste ne tombe pas à cause d'un calcul. Un calcul qui échoue laisse les listes précédentes en service.
+Mémoire bornée partout (index, caches) : un serveur modeste ne tombe pas à cause d'un calcul. Un calcul qui échoue laisse les listes précédentes en service. Une écriture impossible dans le dossier de données du plugin (disque plein, droits) lève une alerte ; chaque fichier n'est écrit que par une écriture à la fois.
 
 ## 3. Garde de compatibilité
 
@@ -39,7 +39,7 @@ Au démarrage, Reco+ vérifie la version de Jellyfin et chaque point d'accroche 
 ## 5. Sécurité et vie privée
 
 - **Droits** : chaque liste passe par les règles d'accès de Jellyfin pour le compte (bibliothèques, contrôle parental).
-- **Secrets** (clé Seerr, URL et jeton du webhook) : fichier séparé (droits 600), jamais renvoyés par l'API ; la page n'en montre que les 4 derniers caractères ; un secret n'est envoyé qu'à l'URL enregistrée avec lui ; le journal masque ce qui y ressemble.
+- **Secrets** (clé Seerr, URL et jeton du webhook) : fichier séparé (droits 600), jamais renvoyés par l'API ; la page n'en montre que les 4 derniers caractères ; la clé de Seerr et le jeton du webhook sont liés à l'adresse pour laquelle ils ont été saisis : une adresse changée ensuite ne les reçoit jamais, la page demande de les saisir à nouveau ; aucune redirection n'est suivie ; le journal masque ce qui y ressemble.
 - **Données externes validées** : identifiants TMDb, chemins d'images ; aucun HTML venu de l'extérieur n'est inséré dans la page.
 - L'**export du jeu de calibrage** est pseudonymisé (comptes renommés u01, u02…, ni nom ni identifiant).
 

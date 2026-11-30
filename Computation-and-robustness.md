@@ -19,7 +19,7 @@ Lists are **precomputed** and served from memory: no Jellyfin page waits for Rec
 5. Every account **in parallel** (half the CPU cores by default): candidates, score, ranking, rows, outside titles and row composition.
 6. Lists written (temporary file then rename: never a half-written file).
 
-Memory is bounded everywhere (indexes, caches): a modest server does not fall over because of a computation. A failed computation leaves the previous lists in service.
+Memory is bounded everywhere (indexes, caches): a modest server does not fall over because of a computation. A failed computation leaves the previous lists in service. A write that fails in the plugin's data folder (full disk, permissions) raises an alert; each file is written by one write at a time.
 
 ## 3. Compatibility guard
 
@@ -39,7 +39,7 @@ At start-up Reco+ checks the Jellyfin version and every hook it uses (services, 
 ## 5. Security and privacy
 
 - **Rights**: every list goes through Jellyfin's access rules for the account (libraries, parental control).
-- **Secrets** (Seerr key, webhook URL and token): separate file (mode 600), never returned by the API; the page only shows their last 4 characters; a secret is only sent to the URL saved with it; the log masks anything that looks like one.
+- **Secrets** (Seerr key, webhook URL and token): separate file (mode 600), never returned by the API; the page only shows their last 4 characters; the Seerr key and the webhook token are tied to the address they were entered for: an address changed later never receives them, and the page asks you to enter them again; redirects are never followed; the log masks anything that looks like one.
 - **External data validated**: TMDb ids, image paths; no HTML coming from outside is inserted into the page.
 - The **calibration dataset export** is pseudonymised (accounts renamed u01, u02…, no name or id).
 
