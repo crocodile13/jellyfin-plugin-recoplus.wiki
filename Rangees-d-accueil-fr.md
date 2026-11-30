@@ -16,7 +16,9 @@ Avec le plugin [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-p
 
 **Jamais un titre dans deux rangées** : chaque rangée prend ses titres dans l'ordre de ce tableau, et seulement parmi les rangées que HSS montre au compte. Chaque rangée a la même taille (20 titres par défaut). Option avancée (coupée par défaut) : laisser revenir dans une autre rangée un titre qui fait partie des meilleurs pour la question de cette rangée.
 
-**Couper une rangée** (case en tête de sa ligne, onglet Accueil) : elle n'existe plus. Elle n'est ni calculée ni lue sur TMDb (sauf les tendances quand elles entrent dans la popularité), ses titres vont aux rangées suivantes, et elle disparaît de la liste de HSS au prochain redémarrage de Jellyfin (d'ici là elle est vide, donc masquée). Ses réglages, dans Reco+ comme dans HSS, sont gardés pour son retour. « Pour toi » reste toujours calculée : elle sert aussi aux suggestions, aux bandeaux et au mode étendu ; HSS peut la masquer.
+**Couper une rangée** (case en tête de sa ligne, onglet Accueil) : elle n'existe plus. Elle n'est ni calculée ni lue sur TMDb (sauf les tendances quand elles entrent dans la popularité), ses titres vont aux rangées suivantes, et elle disparaît de la liste de HSS au prochain redémarrage de Jellyfin (d'ici là elle est vide, donc masquée). Ses réglages, dans Reco+ comme dans HSS, sont gardés pour son retour. « Pour toi » aussi se coupe : masquée ou coupée, elle ne réserve plus ses titres, la suite du classement commence au premier titre du compte.
+
+**Suggestions et bandeaux** (Media Bar Enhanced…) : ils lisent la section choisie dans l'onglet Général (par défaut « Pour toi » pour les suggestions, les catégories « Parce que tu as aimé » pour l'onglet Suggestions des films), ou Jellyfin. Cette section est calculée pour eux seuls, comme si elle était la seule rangée, même coupée sur l'accueil : uniquement des titres de la bibliothèque.
 
 ## 2. Films, séries, ou les deux
 
