@@ -9,8 +9,8 @@ The page has one tab per topic:
 | Tab | Content |
 |---|---|
 | State | compatibility checks, last computation, per-account readiness, TMDb agreement for the library, current lists read, effect of the recommendations (started within 7 days, finished within 30, by row and position) |
-| General | what to replace, what is read besides the history (including titles shown but never opened and TMDb recommendations for the library), ignored accounts, interface language |
-| Home | one line per Home Screen Sections row, in allocation order: title, movies and/or series (or two separate rows), content (library only, outside the library only, or mixed); current lists (trending period, titles read, share of taste in the order); how to mix (one every N cards, or freely by the engine's joint ranking on the signals both kinds of titles have: taste, rating, recent release; optionally a minimum number of outside titles shown and "discovery" slots for the best-rated ones); row size. What depends on Seerr or extended mode is greyed out with the reason when they are off |
+| General | what is replaced in Jellyfin (the movies' Suggestions tab, suggestions, “More like this”; for each, where it shows and what reads it, such as Media Bar Enhanced), what is read besides the history (including titles shown but never opened and TMDb recommendations for the library), ignored accounts, interface language |
+| Home | one line per Home Screen Sections row, in allocation order: on or off, title, movies and/or series (or two separate rows), content (library only, outside the library only, or mixed); current lists (trending period, titles read, share of taste in the order); how to mix (one every N cards, or freely by the engine's joint ranking on the signals both kinds of titles have: taste, rating, recent release; optionally a minimum number of outside titles shown and "discovery" slots for the best-rated ones); row size. What depends on Seerr or extended mode is greyed out with the reason when they are off |
 | Lists | what is shown, applied after ranking: share of daily randomness, minimum movies / series, excluded genres, minimum rating and year, whether titles already marked (rated, favourite, requested) are proposed, diversity (personalised, calibrated or fixed), sagas, what is new in what the account follows |
 | Engine *(advanced)* | every ranking factor (favourites, requests, abandons, similarities, watched together, title origin, freshness, popularity, rating, TMDb agreement, content features) can be switched off or made weaker/stronger (×0.25 to ×3); durations; defaults are the evaluated ones |
 | Seerr | URL and key, with a **Test** button that uses the values typed in without saving them |
@@ -22,7 +22,7 @@ The page has one tab per topic:
 
 Settings level (selector at the right of the tabs, remembered per browser); hidden settings keep their value and are saved:
 
-- **Essential** (default): what it takes for everything to work — what Reco+ replaces, the home rows (title, movies/series, content), Seerr, extended mode on/off, filters and excluded genres, ignored accounts, language.
+- **Essential** (default): what it takes for everything to work — what Reco+ replaces, the home rows (on or off, title, movies/series, content), Seerr, extended mode on/off, filters and excluded genres, ignored accounts, language.
 - **Advanced**: to fine-tune — the Engine (ranking factors, durations) and Calibration tabs, current lists, mixing, top of the list, sagas, discovery sources.
 - **Expert**: every detailed setting of the engine, the exploration and the calibration statistics.
 - **Developer mode** (separate checkbox: tools, not settings): the Log tab, the calibration data export, the step-by-step path of each calibration method, and what each extended-mode source brought in the Preview.

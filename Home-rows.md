@@ -16,6 +16,8 @@ With the [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-plugin-
 
 **Never a title in two rows**: each row takes its titles in the order of this table, and only among the rows HSS shows to the account. Every row has the same size (20 titles by default). Advanced option (off by default): let a title come back in another row when it is among that row's best for its question.
 
+**Turning a row off** (checkbox at the start of its line, Home tab): it no longer exists. It is neither computed nor read from TMDb (except trending when it counts in popularity), its titles go to the following rows, and it leaves HSS's list at the next Jellyfin restart (until then it is empty, so hidden). Its settings, in Reco+ and in HSS, are kept for its return. “For you” is always computed: it also feeds suggestions, banners and extended mode; HSS can hide it.
+
 ## 2. Movies, series, or both
 
 Each row can show movies and series, movies only, series only, or be **split into two rows** (each with its title). On Save, Reco+ updates each account's HSS home screen: where the row was shown, its two halves take its place (and the other way round when merged back).
