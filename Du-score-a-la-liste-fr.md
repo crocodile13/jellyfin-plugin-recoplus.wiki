@@ -4,7 +4,7 @@
 
 Trier par score ne suffit pas : cinq films du même genre d'affilée, le tome 4 d'une saga dont on n'a pas vu le 1, ou une liste identique chaque jour seraient de mauvaises recommandations. Le classement final ajoute ces règles, dans cet ordre.
 
-## 1. Diversité (trois modes, onglet Listes)
+## 1. Diversité (trois modes, réglages communs de l'onglet Accueil)
 
 - **Personnalisée** (par défaut) : la liste est aussi variée que ce que le compte aime. Plusieurs forces de pénalité de redondance (MMR, Carbonell & Goldstein 1998) sont essayées, et la liste gardée est celle dont la variété ressemble le plus à celle des titres aimés : un éclectique reçoit une liste variée, le fan d'un seul genre une liste resserrée.
 - **Calibrée** (Steck, RecSys 2018) : la part de chaque genre dans la liste suit sa part dans l'historique (70 % de thrillers vus → environ 70 % proposés, pas 100 %).
@@ -27,15 +27,14 @@ Pendant **45 jours** après leur arrivée, et au plus **3 titres**, avant le res
 - pour une série aimée mais pas vue ici : seulement des épisodes diffusés récemment ;
 - le volet suivant d'une saga dont les précédents ont été vus.
 
-Et avant tout, 3 jours par défaut : un titre que le compte a **demandé** et qui vient d'arriver dans la bibliothèque (en tête de « Pour toi », des suggestions lues par les bandeaux comme Media Bar Enhanced, ou des deux : réglable ; 0 = jamais). Ensuite il est classé comme n'importe quel titre. Un titre demandé pas encore arrivé, ou seulement mis en liste de suivi, n'est jamais en tête. Les filtres des listes s'appliquent aussi.
+Et avant tout, 3 jours par défaut : un titre que le compte a **demandé** et qui vient d'arriver dans la bibliothèque (en tête de « Pour toi », des suggestions lues par les bandeaux comme Media Bar Enhanced, ou des deux : réglable ; 0 = jamais). Ensuite il est classé comme n'importe quel titre. Un titre demandé pas encore arrivé, ou seulement mis en liste de suivi, n'est jamais en tête. Les filtres valables partout s'appliquent aussi (réglages communs de l'onglet Accueil).
 
-## 4. Présentation (onglet Listes)
+## 4. Présentation
 
 Appliqué après le classement, sans changer le goût :
 
-- **Filtres** : genres jamais proposés, note minimale, année minimale. Un titre sans note ou sans année passe.
-- **Minimums** films et séries dans la tête de liste : s'il en manque, les mieux classés remontent à la place des derniers de l'autre sorte.
-- **Hasard du jour** (0 % par défaut) : une part de la tête de liste tirée au hasard parmi tout ce qui est proposable, à des places tirées au hasard. Le tirage change chaque jour et reste le même dans la journée.
+- **Filtres valables partout** (réglages communs de l'onglet Accueil) : genres et étiquettes exclus partout, note minimale, année minimale. Un titre sans note ou sans année passe. Chaque section ajoute ses propres filtres (inclure et exclure, voir [Rangées d'accueil](Rangees-d-accueil-fr)).
+- **Composition du haut de liste** (réglage de chaque section dont la source est le classement du compte ; la liste présentée a celle de la première section active, « Pour toi » par défaut) : **minimums** de films et de séries dans le haut de liste (s'il en manque, les mieux classés remontent à la place des derniers de l'autre sorte) et **hasard du jour** (0 % par défaut : une part du haut de liste tirée au hasard parmi tout ce qui est proposable, à des places tirées au hasard ; le tirage change chaque jour et reste le même dans la journée).
 - Les titres déjà **marqués** (notés, favoris, demandés) ne sont pas proposés : ils sont connus (réglage pour les proposer quand même).
 
 ## 5. Où sert cette liste
@@ -43,7 +42,7 @@ Appliqué après le classement, sans changer le goût :
 - La rangée « Pour toi » et les autres [rangées d'accueil](Rangees-d-accueil-fr) ;
 - `/Items/Suggestions` (chez Jellyfin : des titres au hasard), lu par certaines applications et par les bandeaux comme Media Bar Enhanced (avec son option « Personalized Recommendations ») ;
 - les catégories « Parce que tu as regardé X » de l'onglet Suggestions des films (`/Movies/Recommendations`, lu aussi par Media Bar Enhanced), tirées de tout l'historique (Jellyfin : les 7 derniers films vus) ;
-- pour ces deux usages, la section de l'accueil lue se choisit dans l'onglet Général (voir [Rangées d'accueil](Rangees-d-accueil-fr)) ;
+- pour ces deux usages, la section de l'accueil lue se choisit en haut de l'onglet Accueil, « Ce que Reco+ remplit » (voir [Rangées d'accueil](Rangees-d-accueil-fr)) ;
 - « **Plus comme ceci** » sur une fiche : ressemblance de contenu au titre affiché, un peu du goût du compte (25 %), et le volet suivant d'une saga en premier.
 
 → Suite : [Rangées d'accueil](Rangees-d-accueil-fr)
