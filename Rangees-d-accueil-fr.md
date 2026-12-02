@@ -16,6 +16,8 @@ Depuis la 1.5.0, chaque rangée d'accueil est une **section** ordinaire : une ca
 | **Parce que tu as aimé X** (1 à 3) | classement du compte, ancrée | autour d'un titre que le compte a regardé et aimé (les plus aimés et récents d'abord, jamais deux de la même saga) : les titres qui lui ressemblent le plus. Moins de 6 titres proches : le titre aimé suivant |
 | **Films pour toi**, **Séries pour toi** | classement du compte | la suite du classement, séparée par défaut (réunie : « Encore pour toi ») |
 
+**Cartes repliées.** Chaque carte tient sur une ligne : interrupteur, titre et un résumé (source, sortes, contenu ; pour une section ancrée, le titre aimé qu'elle prend : n° 1, 2, 3…). Un clic la déplie ; le navigateur se souvient des cartes ouvertes.
+
 **Ordre des cartes = priorité.** Quand un titre conviendrait à plusieurs sections, la carte la plus haute le prend ; les suivantes choisissent parmi ce qui reste. ↑ et ↓ sur chaque carte changent la priorité ; l'ordre d'affichage reste celui de HSS. Une section que HSS ne montre pas à un compte ne lui réserve rien.
 
 **Reprises.** Par défaut, un titre n'apparaît que dans une rangée. Une section peut reprendre un titre déjà montré plus haut s'il fait partie de ses meilleurs (réglage « reprend des titres déjà montrés : parmi ses meilleurs N % », 0 % par défaut), jamais dans la rangée juste au-dessus, et jamais dans plus de rangées que « rangées au plus par titre » (réglages communs).

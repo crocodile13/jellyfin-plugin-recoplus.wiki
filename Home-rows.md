@@ -16,6 +16,8 @@ Since 1.5.0, every home row is an ordinary **section**: one card per section on 
 | **Because you liked X** (1 to 3) | account ranking, anchored | around a title the account watched and liked (most liked and recent first, never two from the same saga): the titles that resemble it most. Fewer than 6 close titles: the next liked title |
 | **Movies for you**, **Series for you** | account ranking | the rest of the ranking, split by default (merged: "More for you") |
 
+**Folded cards.** Each card fits on one line: switch, title and a summary (source, kinds, content; for an anchored section, the liked title it takes: #1, #2, #3…). A click opens it; the browser remembers which cards are open.
+
 **Card order = priority.** When a title would suit several sections, the highest card takes it; the following ones choose among what is left. ↑ and ↓ on each card change the priority; the display order stays HSS's. A section that HSS does not show to an account reserves nothing for it.
 
 **Repeats.** By default a title appears in one row only. A section can take back a title already shown higher up when it is among its own best (setting "repeats titles already shown: among its best N %", 0 % by default), never in the row just above, and never in more rows than "rows per title at most" (shared settings).
