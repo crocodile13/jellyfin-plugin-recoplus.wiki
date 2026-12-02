@@ -22,7 +22,9 @@ Les **comptes ignorés** (invité, test, enfant…) n'ont pas de recommandations
 |---|---|---|
 | **Jellyfin Enhanced** (lu sans rien modifier) | avis 1 à 5 étoiles de chaque compte ; titres masqués partout (« pas intéressé ») | ni avis du foyer, ni masquages |
 | **Playback Reporting** | date du **premier** vrai lancement de chaque titre (Jellyfin ne garde que la dernière) ; lectures des anciens fichiers remplacés par Radarr/Sonarr rattachées au titre actuel | dates moins précises (utile surtout au calibrage) |
-| **Seerr** | demandes et listes de suivi de chaque compte lié ; nombre de votes TMDb derrière chaque note ; recommandations TMDb des titres aimés ; listes du moment (tendances, populaires, à venir) ; tout le mode étendu | pas de mode étendu, pas de listes du moment, pas d'accord TMDb |
+| **Seerr** | demandes et listes de suivi de chaque compte lié ; nombre de votes TMDb derrière chaque note ; recommandations TMDb des titres aimés ; listes du moment (tendances, les plus populaires de tous les temps, nouvelles sorties, à venir) ; tout le mode étendu | pas de mode étendu, pas de listes du moment, pas d'accord TMDb |
+| **Navigateur** (script de l'accueil) | le fuseau horaire et les langues du navigateur du compte connecté, pour deviner son pays (dates des nouvelles sorties, origine des titres) ; rien d'autre | pays tiré des langues de Jellyfin, sinon du serveur |
+| **Page Reco+ de chaque utilisateur** (Plugin Pages) | ce que le compte y a choisi, si je le lui ouvre : son pays, couper les titres hors bibliothèque | réglages du serveur |
 | **Titres montrés sans être ouverts** | le script de l'accueil note, une fois par jour, chaque carte d'une rangée Reco+ restée au moins une seconde à l'écran du compte connecté (onglet au premier plan), et les titres qu'il ouvre | pas d'effet « montré sans être ouvert » |
 
 ## Dates inconnues et marquages en masse
@@ -37,6 +39,6 @@ Un titre présent deux fois (même identifiant TMDb, par exemple dans deux bibli
 
 ## Ce que Reco+ n'envoie nulle part
 
-Rien ne quitte le serveur, sauf les appels à **votre** Seerr (qui interroge TMDb). Aucune demande n'est jamais faite automatiquement : un bouton « Demander » agit au nom du compte, avec ses droits et quotas Seerr.
+Rien ne quitte le serveur, sauf les appels à **votre** Seerr (qui interroge TMDb) et, si vous en avez configuré un, le **webhook** de notification, qui ne reçoit que des alertes (une partie coupée, un calcul en échec), jamais de données de visionnage. Aucune demande n'est jamais faite automatiquement : un bouton « Demander » agit au nom du compte, avec ses droits et quotas Seerr.
 
 → Suite : [Du visionnage au goût](Du-visionnage-au-gout-fr)

@@ -22,7 +22,9 @@ Reco+ asks nothing of the accounts: it reads what already exists. Each optional 
 |---|---|---|
 | **Jellyfin Enhanced** (read without changing anything) | each account's 1–5 star reviews; titles hidden everywhere ("not interested") | no household reviews, no hidden titles |
 | **Playback Reporting** | the date of the **first** real play of each title (Jellyfin only keeps the last); plays of old files replaced by Radarr/Sonarr attached to the current title | less precise dates (mostly useful to calibration) |
-| **Seerr** | requests and watchlists of each linked account; number of TMDb votes behind each rating; TMDb recommendations of liked titles; current lists (trending, popular, upcoming); all of extended mode | no extended mode, no current lists, no TMDb agreement |
+| **Seerr** | requests and watchlists of each linked account; number of TMDb votes behind each rating; TMDb recommendations of liked titles; current lists (trending, most popular of all time, new releases, upcoming); all of extended mode | no extended mode, no current lists, no TMDb agreement |
+| **Browser** (home-screen script) | the time zone and languages of the signed-in account's browser, to guess its country (new-release dates, title origin); nothing else | country taken from Jellyfin's languages, else the server's |
+| **Each user's Reco+ page** (Plugin Pages) | what the account chose there, if I open it to them: its country, turning off titles outside the library | server settings |
 | **Titles shown without being opened** | the home-screen script notes, once a day, each card of a Reco+ row that stayed at least one second on the signed-in account's screen (tab in the foreground), and the titles it opens | no "shown without being opened" effect |
 
 ## Unknown dates and bulk marks
@@ -37,6 +39,6 @@ A title present twice (same TMDb id, e.g. in two libraries) is proposed once, an
 
 ## What Reco+ sends anywhere
 
-Nothing leaves the server except calls to **your** Seerr (which queries TMDb). Nothing is ever requested automatically: a "Request" button acts on behalf of the account, with its own Seerr permissions and quotas.
+Nothing leaves the server except calls to **your** Seerr (which queries TMDb) and, if you set one up, the notification **webhook**, which only receives alerts (a part switched off, a failed computation), never watch data. Nothing is ever requested automatically: a "Request" button acts on behalf of the account, with its own Seerr permissions and quotas.
 
 → Next: [From viewing to taste](From-viewing-to-taste)

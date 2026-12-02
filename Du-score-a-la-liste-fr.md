@@ -41,8 +41,9 @@ Appliqué après le classement, sans changer le goût :
 ## 5. Où sert cette liste
 
 - La rangée « Pour toi » et les autres [rangées d'accueil](Rangees-d-accueil-fr) ;
-- `/Items/Suggestions` (chez Jellyfin : des titres au hasard) ;
-- les catégories « Parce que tu as regardé X » de l'onglet Suggestions des films et de la Media Bar (`/Movies/Recommendations`), tirées de tout l'historique (Jellyfin : les 7 derniers films vus) ;
+- `/Items/Suggestions` (chez Jellyfin : des titres au hasard), lu par certaines applications et par les bandeaux comme Media Bar Enhanced (avec son option « Personalized Recommendations ») ;
+- les catégories « Parce que tu as regardé X » de l'onglet Suggestions des films (`/Movies/Recommendations`, lu aussi par Media Bar Enhanced), tirées de tout l'historique (Jellyfin : les 7 derniers films vus) ;
+- pour ces deux usages, la section de l'accueil lue se choisit dans l'onglet Général (voir [Rangées d'accueil](Rangees-d-accueil-fr)) ;
 - « **Plus comme ceci** » sur une fiche : ressemblance de contenu au titre affiché, un peu du goût du compte (25 %), et le volet suivant d'une saga en premier.
 
 → Suite : [Rangées d'accueil](Rangees-d-accueil-fr)

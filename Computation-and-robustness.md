@@ -40,7 +40,8 @@ At start-up Reco+ checks the Jellyfin version and every hook it uses (services, 
 
 - **Rights**: every list goes through Jellyfin's access rules for the account (libraries, parental control).
 - **Secrets** (Seerr key, webhook URL and token): separate file (mode 600), never returned by the API; the page only shows their last 4 characters; the Seerr key and the webhook token are tied to the address they were entered for: an address changed later never receives them, and the page asks you to enter them again; redirects are never followed; the log masks anything that looks like one.
-- **External data validated**: TMDb ids, image paths; no HTML coming from outside is inserted into the page.
+- **External data validated**: TMDb ids, image paths; no HTML coming from outside is inserted into the page. Every input is treated as hostile (an account's request, Seerr's answers, metadata, other plugins' files): size bounded before reading (an oversized request is refused), timeouts, types checked; the integration test checks it with a fake malicious Seerr, a booby-trapped library and absurd requests.
+- **Deleted account**: at the next full computation, everything Reco+ kept about it (lists, titles shown, proposals, preferences) is forgotten, and the files are rewritten at once, without waiting for their usual write.
 - The **calibration dataset export** is pseudonymised (accounts renamed u01, u02…, no name or id).
 
 ← Back: [Home](Home)

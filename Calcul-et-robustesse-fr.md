@@ -40,7 +40,8 @@ Au démarrage, Reco+ vérifie la version de Jellyfin et chaque point d'accroche 
 
 - **Droits** : chaque liste passe par les règles d'accès de Jellyfin pour le compte (bibliothèques, contrôle parental).
 - **Secrets** (clé Seerr, URL et jeton du webhook) : fichier séparé (droits 600), jamais renvoyés par l'API ; la page n'en montre que les 4 derniers caractères ; la clé de Seerr et le jeton du webhook sont liés à l'adresse pour laquelle ils ont été saisis : une adresse changée ensuite ne les reçoit jamais, la page demande de les saisir à nouveau ; aucune redirection n'est suivie ; le journal masque ce qui y ressemble.
-- **Données externes validées** : identifiants TMDb, chemins d'images ; aucun HTML venu de l'extérieur n'est inséré dans la page.
+- **Données externes validées** : identifiants TMDb, chemins d'images ; aucun HTML venu de l'extérieur n'est inséré dans la page. Toute entrée est tenue pour hostile (requête d'un compte, réponse de Seerr, métadonnées, fichiers des autres plugins) : taille bornée avant lecture (une requête trop grosse est refusée), délais, types vérifiés ; le test d'intégration le vérifie avec un faux Seerr malveillant, une bibliothèque piégée et des requêtes absurdes.
+- **Compte supprimé** : au calcul complet suivant, tout ce que Reco+ gardait sur lui (listes, titres montrés, propositions, préférences) est oublié, et les fichiers sont réécrits aussitôt, sans attendre leur écriture habituelle.
 - L'**export du jeu de calibrage** est pseudonymisé (comptes renommés u01, u02…, ni nom ni identifiant).
 
 ← Retour : [Accueil](Accueil-fr)

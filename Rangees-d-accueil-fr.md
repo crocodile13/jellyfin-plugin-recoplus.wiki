@@ -12,7 +12,7 @@ Avec le plugin [Home Screen Sections](https://github.com/IAmParadox27/jellyfin-p
 | **Tendances**, **Les plus populaires de tous les temps**, **Nouvelles sorties**, **À venir** (avec Seerr) | les listes TMDb du moment, ordonnées selon un mélange réglable de l'ordre TMDb et du goût du compte (voir plus bas) |
 | **Nouveautés pour toi** | les titres arrivés récemment **et** dans le premier quart du compte par goût : un mois calme ne la remplit pas de n'importe quoi |
 | **Parce que tu as aimé X** (1 à 3) | autour d'un titre que le compte a regardé et aimé (les plus aimés et récents d'abord, jamais deux de la même saga) : les titres qui lui ressemblent le plus. Moins de 6 titres proches : la rangée est vide |
-| **Films pour toi**, **Séries pour toi** | la suite du classement, séparée par défaut (réunie : « Plus pour toi ») |
+| **Films pour toi**, **Séries pour toi** | la suite du classement, séparée par défaut (réunie : « Encore pour toi ») |
 
 **Jamais un titre dans deux rangées** : chaque rangée prend ses titres dans l'ordre de ce tableau, et seulement parmi les rangées que HSS montre au compte. Chaque rangée a la même taille (20 titres par défaut). Option avancée (coupée par défaut) : laisser revenir dans une autre rangée un titre qui fait partie des meilleurs pour la question de cette rangée.
 

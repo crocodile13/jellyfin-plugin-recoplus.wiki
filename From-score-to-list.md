@@ -41,8 +41,9 @@ Applied after ranking, without changing the taste:
 ## 5. Where this list is used
 
 - The "For you" row and the other [home rows](Home-rows);
-- `/Items/Suggestions` (in Jellyfin: random titles);
-- the "Because you watched X" categories of the movies Suggestions tab and of the Media Bar (`/Movies/Recommendations`), drawn from the whole history (Jellyfin: the last 7 movies watched);
+- `/Items/Suggestions` (in Jellyfin: random titles), read by some apps and by banners such as Media Bar Enhanced (with its "Personalized Recommendations" option);
+- the "Because you watched X" categories of the movies Suggestions tab (`/Movies/Recommendations`, also read by Media Bar Enhanced), drawn from the whole history (Jellyfin: the last 7 movies watched);
+- for these two uses, the home section they read is chosen in the General tab (see [Home rows](Home-rows));
 - "**More like this**" on a title page: content similarity to the title shown, a little of the account's taste (25 %), and the next part of a saga first.
 
 → Next: [Home rows](Home-rows)
