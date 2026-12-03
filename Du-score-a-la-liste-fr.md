@@ -6,11 +6,11 @@ Trier par score ne suffit pas : cinq films du même genre d'affilée, le tome 4 
 
 ## 1. Diversité (trois modes, réglages communs de l'onglet Accueil)
 
-- **Personnalisée** (par défaut) : la liste est aussi variée que ce que le compte aime. Plusieurs forces de pénalité de redondance (MMR, Carbonell & Goldstein 1998) sont essayées, et la liste gardée est celle dont la variété ressemble le plus à celle des titres aimés : un éclectique reçoit une liste variée, le fan d'un seul genre une liste resserrée.
+- **Personnalisée** (par défaut) : la liste est aussi variée que ce que le compte aime. Plusieurs forces de diversité (MMR, Carbonell & Goldstein 1998) sont essayées, et la liste gardée est celle dont la variété ressemble le plus à celle des titres aimés : un éclectique reçoit une liste variée, le fan d'un seul genre une liste resserrée.
 - **Calibrée** (Steck, RecSys 2018) : la part de chaque genre dans la liste suit sa part dans l'historique (70 % de thrillers vus → environ 70 % proposés, pas 100 %).
-- **Fixe** : la même pénalité pour tous.
+- **Fixe** : la même force pour tous (réglage « Force de la diversité », 0,3 par défaut).
 
-La pénalité de redondance : chaque titre placé est comparé à ceux déjà au-dessus, et perd une part de son score s'il leur ressemble trop.
+La force de la diversité : chaque titre placé est comparé à ceux déjà au-dessus, et perd une part de son score s'il leur ressemble trop. Coupée, c'est l'ordre pur des goûts ; plus forte, la liste varie davantage, quitte à faire monter des titres un peu moins dans les goûts.
 
 ## 2. Sagas
 

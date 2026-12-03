@@ -43,7 +43,7 @@ Les bonus sont **multiplicatifs** : ils agrandissent un goût existant, ils n'en
 |---|---|
 | **Nouveauté** | `e^(−jours depuis l'ajout / 45)` ; poids plafonné à 4 |
 | **Popularité** | dans le foyer : `ln(1 + comptes qui l'ont vu) / ln(1 + max)` ; avec la tendance TMDb du moment : `1 − (1 − foyer) × (1 − 0,5 × intensité)`, intensité `1/√(1 + place dans la liste)` |
-| **Note** | note de la communauté ramenée vers 6,5 quand elle repose sur peu de votes (moyenne bayésienne, 150 votes fictifs : 9/10 sur 12 votes ≈ 6,7, sur 20 000 = 9), puis `(note − 6,5) / 2` borné entre −1 et 1 ; source réglable (communauté, critiques, la meilleure, la moyenne) |
+| **Note** | note du public ramenée vers 6,5 quand elle repose sur peu de votes (moyenne bayésienne, 150 votes fictifs : 9/10 sur 12 votes ≈ 6,7, sur 20 000 = 9), puis `(note − 6,5) / 2` borné entre −1 et 1 ; source réglable (communauté, critiques, la meilleure, la moyenne) |
 | **Accord TMDb** (avec Seerr) | TMDb recommande-t-il ce titre à partir de plusieurs titres aimés du compte ? Chaque mention pèse l'amour du titre source et s'atténue avec sa place (`1/√(1 + place)`) ; un titre recommandé partout est atténué comme un mot trop fréquent |
 | **Avis du foyer** | avis Jellyfin Enhanced des **autres** comptes, mêlés à 2 avis neutres fictifs : un seul 5 étoiles pèse peu, cinq concordants beaucoup |
 | **Sortie récente** | `e^(−jours depuis la sortie / 365)` ; coupé par défaut (non évalué) |
@@ -66,7 +66,7 @@ Un titre demandé dans Seerr (ou mis en liste de suivi) et jamais regardé :
 
 ## 6. Nouveau compte
 
-Sans goût connu, tous les titres auraient le même score. Un **a priori** est ajouté : ce que regarde le foyer, puis la note de la communauté. Son poids s'efface continûment avec le goût du compte (moitié vers deux titres aimés, négligeable ensuite).
+Sans goût connu, tous les titres auraient le même score. Un **a priori** est ajouté : ce que regarde le foyer, puis la note du public. Son poids s'efface continûment avec le goût du compte (moitié vers deux titres aimés, négligeable ensuite).
 
 ## 7. Correction apprise (facultatif)
 

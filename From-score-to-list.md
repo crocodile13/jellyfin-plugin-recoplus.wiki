@@ -6,11 +6,11 @@ Sorting by score is not enough: five movies of the same genre in a row, part 4 o
 
 ## 1. Diversity (three modes, shared settings of the Home tab)
 
-- **Personalised** (default): the list is as varied as what the account likes. Several redundancy-penalty strengths (MMR, Carbonell & Goldstein 1998) are tried, and the list kept is the one whose variety is closest to that of the liked titles: an eclectic viewer gets a varied list, a one-genre fan a focused one.
+- **Personalised** (default): the list is as varied as what the account likes. Several diversity strengths (MMR, Carbonell & Goldstein 1998) are tried, and the list kept is the one whose variety is closest to that of the liked titles: an eclectic viewer gets a varied list, a one-genre fan a focused one.
 - **Calibrated** (Steck, RecSys 2018): each genre's share in the list follows its share in the history (70 % thrillers watched → about 70 % proposed, not 100 %).
-- **Fixed**: the same penalty for everyone.
+- **Fixed**: the same strength for everyone (setting “Diversity strength”, 0.3 by default).
 
-The redundancy penalty: each placed title is compared with those already above, and loses part of its score if it resembles them too much.
+Diversity strength: each placed title is compared with those already above, and loses part of its score if it resembles them too much. Off, it is the pure order of tastes; stronger, the list varies more, at the cost of raising titles slightly less to the account's taste.
 
 ## 2. Sagas
 

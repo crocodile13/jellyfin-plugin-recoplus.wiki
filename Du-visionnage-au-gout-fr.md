@@ -58,6 +58,6 @@ Le goût d'un compte, c'est :
 - la liste de ses **titres aimés** (signal > 0) et de leur poids ;
 - la liste de ses **titres rejetés** (signal < 0) ;
 - un **profil** : la moyenne pondérée des vecteurs de contenu des titres aimés, moins celle des titres rejetés (×0,6) — voir [Ressemblance entre titres](Ressemblance-entre-titres-fr) ;
-- en option (coupé par défaut) : un **goût du moment** (les 5 derniers titres aimés) et un goût par **heure de la journée** (nuit, matin, après-midi, soirée).
+- en option (coupé par défaut) : un **goût du moment** (les 5 derniers titres aimés) et un goût par **heure de la journée** (nuit 0-6 h, matin 6-12 h, après-midi 12-18 h, soirée 18-24 h, dans le fuseau du serveur ou celui réglé dans l'onglet Général) : une liste est alors calculée par tranche et servie selon l'heure.
 
 → Suite : [Ressemblance entre titres](Ressemblance-entre-titres-fr)

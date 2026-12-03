@@ -43,7 +43,7 @@ Bonuses are **multiplicative**: they enlarge an existing taste, they do not crea
 |---|---|
 | **Freshness** | `e^(−days since added / 45)`; weight capped at 4 |
 | **Popularity** | in the household: `ln(1 + accounts that watched it) / ln(1 + max)`; with TMDb's current trend: `1 − (1 − household) × (1 − 0.5 × intensity)`, intensity `1/√(1 + place in the list)` |
-| **Rating** | community rating pulled towards 6.5 when it rests on few votes (Bayesian average, 150 virtual votes: 9/10 on 12 votes ≈ 6.7, on 20,000 = 9), then `(rating − 6.5) / 2` bounded to −1…1; adjustable source (community, critics, best, mean) |
+| **Rating** | audience rating pulled towards 6.5 when it rests on few votes (Bayesian average, 150 virtual votes: 9/10 on 12 votes ≈ 6.7, on 20,000 = 9), then `(rating − 6.5) / 2` bounded to −1…1; adjustable source (community, critics, best, mean) |
 | **TMDb agreement** (with Seerr) | does TMDb recommend this title from several of the account's liked titles? Each mention weighs how much the source title is liked and fades with its position (`1/√(1 + position)`); a title recommended from everything is damped like a too-frequent word |
 | **Household reviews** | Jellyfin Enhanced reviews of the **other** accounts, mixed with 2 virtual neutral reviews: one 5-star review weighs little, five matching ones a lot |
 | **Recent release** | `e^(−days since release / 365)`; off by default (not evaluated) |
@@ -66,7 +66,7 @@ A title requested in Seerr (or watchlisted) and never watched:
 
 ## 6. New accounts
 
-With no known taste, every title would score the same. A **prior** is added: what the household watches, then the community rating. Its weight fades continuously with the account's taste (half at about two liked titles, negligible after).
+With no known taste, every title would score the same. A **prior** is added: what the household watches, then the audience rating. Its weight fades continuously with the account's taste (half at about two liked titles, negligible after).
 
 ## 7. Learned correction (optional)
 

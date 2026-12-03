@@ -58,6 +58,6 @@ An account's taste is:
 - its **liked titles** (signal > 0) and their weights;
 - its **rejected titles** (signal < 0);
 - a **profile**: the weighted mean of the liked titles' content vectors, minus that of the rejected ones (×0.6) — see [Similarity between titles](Similarity-between-titles);
-- optionally (off by default): a **current taste** (last 5 liked titles) and a taste per **time of day** (night, morning, afternoon, evening).
+- optionally (off by default): a **current taste** (last 5 liked titles) and a taste per **time of day** (night 0–6, morning 6–12, afternoon 12–18, evening 18–24, in the server's time zone or the one set in the General tab): one list is then computed per slot and served by the hour.
 
 → Next: [Similarity between titles](Similarity-between-titles)
