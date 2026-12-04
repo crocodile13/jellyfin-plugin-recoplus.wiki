@@ -2,7 +2,7 @@
 
 # Reco+ : comment fonctionnent les recommandations
 
-Ce wiki explique **exactement** comment Reco+ choisit ce qu'il propose à chaque compte, de la lecture de l'historique jusqu'aux cartes de l'accueil. Il décrit la version 1.5 ; les valeurs citées sont les valeurs par défaut (presque toutes réglables, onglet Moteur ou Mode étendu).
+Ce wiki explique **exactement** comment Reco+ choisit ce qu'il propose à chaque compte, de la lecture de l'historique jusqu'aux cartes de l'accueil. Il décrit la version 1.6 ; les valeurs citées sont les valeurs par défaut (presque toutes réglables, onglet Moteur ou Mode étendu).
 
 Pour installer et configurer le plugin, voir le [README](https://github.com/crocodile13/jellyfin-plugin-recoplus/blob/main/README.fr.md).
 
