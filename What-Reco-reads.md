@@ -26,6 +26,7 @@ Reco+ asks nothing of the accounts: it reads what already exists. Each optional 
 | **Browser** (home-screen script) | the time zone and languages of the signed-in account's browser, to guess its country (new-release dates, title origin); nothing else | country taken from Jellyfin's languages, else the server's |
 | **Each user's Reco+ page** (Plugin Pages) | what the account chose there, if I open it to them: its country, turning off titles outside the library | server settings |
 | **Titles shown without being opened** | the home-screen script notes, once a day, each card of a Reco+ row that stayed at least one second on the signed-in account's screen (tab in the foreground), and the titles it opens | no "shown without being opened" effect |
+| **Home activity** (from 1.7.0; off by default, not advised for a small household) | if I turn it on (General tab, "Home activity measurement"), the home-screen script records the cards seen, opened and requested in the Reco+ sections, with the section, the place and the section's settings at that moment; I choose the kinds recorded, the detail (per account, or totals only with no account or title), how long it is kept (90 days by default), the accounts and sections measured, and whether everyone may refuse on their page. Summary in the State tab, pseudonymised export; "Erase data" erases at once, for the chosen accounts or for all, this activity, the titles shown and the suggestion ledger (never Jellyfin's history) | nothing is recorded |
 
 ## Unknown dates and bulk marks
 
