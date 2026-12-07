@@ -114,7 +114,9 @@ Nothing on the home cards, nothing when the title is opened from elsewhere. **No
 
 ## 11. Without Home Screen Sections
 
-The rows do not exist; Reco+ still replaces Jellyfin's suggestions, "More like this" and the movies Suggestions tab. Titles outside the library then get their own row, below the first one of the home screen.
+The rows do not exist; Reco+ still replaces Jellyfin's suggestions, "More like this" and the movies Suggestions tab. Home Screen Sections is the real form of the Reco+ home screen: without it (or without File Transformation, which it needs), the configuration page says so in large print, at the top of every tab, with the repository where to find it.
+
+Otherwise, the **standalone row without Home Screen Sections** (Extended mode tab, with Seerr) adds a single row of titles outside the library, below the first one of the home screen: the titles found from the account's tastes, at the size of the main section, without those of the current lists or the other sections. It scrolls like Jellyfin's rows (arrows, mouse wheel); a poster opens the title's Seerr page if its public address is set, otherwise its TMDb page. Since 1.7.0 it is off on a new installation; an upgraded installation keeps it as it was.
 
 ## 12. TV apps
 

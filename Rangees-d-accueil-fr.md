@@ -114,7 +114,9 @@ Rien sur les cartes de l'accueil, rien quand le titre est ouvert d'ailleurs. **A
 
 ## 11. Sans Home Screen Sections
 
-Les rangées n'existent pas ; Reco+ remplace quand même les suggestions de Jellyfin, « Plus comme ceci » et l'onglet Suggestions des films. Les titres hors bibliothèque ont alors leur propre rangée, sous la première de l'accueil.
+Les rangées n'existent pas ; Reco+ remplace quand même les suggestions de Jellyfin, « Plus comme ceci » et l'onglet Suggestions des films. Home Screen Sections est la vraie forme de l'accueil de Reco+ : sans lui (ou sans File Transformation, dont il a besoin), la page de configuration le dit en grand, en tête de chaque onglet, avec le dépôt où le trouver.
+
+À défaut, la **rangée à part sans Home Screen Sections** (onglet Mode étendu, avec Seerr) ajoute une seule rangée de titres hors bibliothèque, sous la première de l'accueil : les titres trouvés selon les goûts du compte, à la taille de la section principale, sans ceux des listes du moment ni les autres sections. Elle défile comme les rangées de Jellyfin (flèches, molette) ; une affiche ouvre la page Seerr du titre si son adresse publique est réglée, sinon sa page TMDb. Depuis 1.7.0, elle est coupée sur une nouvelle installation ; une installation mise à jour la garde telle qu'elle était.
 
 ## 12. Applications TV
 
