@@ -12,7 +12,7 @@ Since 1.5.0, every home row is an ordinary **section**: one card per section on 
 |---|---|---|
 | **For you** | account ranking, pinned titles on top | the top of the account's ranking: pinned titles, then its best titles |
 | **Trending**, **Most popular of all time**, **Best rated of all time** (from 1.7.0), **New releases**, **Upcoming** (with Seerr) | TMDb current list | TMDb's lists, ordered by an adjustable blend of TMDb's order and the account's taste (see below) |
-| **New for you** | library new arrivals | recent arrivals **that** rank in the account's top quarter by taste: a quiet month does not fill it with anything |
+| **Recently added for you** (« New for you » before 1.8.0) | titles added to the library lately, whatever their release date (films released lately: « New releases ») | recent arrivals **that** rank in the account's top quarter by taste: a quiet month does not fill it with anything |
 | **Because you liked X** (1 to 3) | account ranking, anchored | around a title the account watched and liked (most liked and recent first, never two from the same saga): the titles that resemble it most. Fewer than 6 close titles: the next liked title |
 | **Movies for you**, **Series for you** | account ranking | the rest of the ranking, split by default (merged: "More for you") |
 

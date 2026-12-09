@@ -12,7 +12,7 @@ Depuis la 1.5.0, chaque rangée d'accueil est une **section** ordinaire : une ca
 |---|---|---|
 | **Pour toi** | classement du compte, épinglés en tête | la tête du classement du compte : titres en tête, puis ses meilleurs titres |
 | **Tendances**, **Les plus populaires de tous les temps**, **Les mieux notés de tous les temps** (à partir de 1.7.0), **Nouvelles sorties**, **À venir** (avec Seerr) | liste du moment (TMDb) | les listes de TMDb, ordonnées selon un mélange réglable de l'ordre TMDb et du goût du compte (voir plus bas) |
-| **Nouveautés pour toi** | nouveautés de la bibliothèque | les titres arrivés récemment **et** dans le premier quart du compte par goût : un mois calme ne la remplit pas de n'importe quoi |
+| **Récemment ajoutés pour toi** (« Nouveautés pour toi » avant 1.8.0) | titres ajoutés récemment à la bibliothèque, quelle que soit leur date de sortie (les films sortis récemment : « Nouvelles sorties ») | les titres arrivés récemment **et** dans le premier quart du compte par goût : un mois calme ne la remplit pas de n'importe quoi |
 | **Parce que tu as aimé X** (1 à 3) | classement du compte, ancrée | autour d'un titre que le compte a regardé et aimé (les plus aimés et récents d'abord, jamais deux de la même saga) : les titres qui lui ressemblent le plus. Moins de 6 titres proches : le titre aimé suivant |
 | **Films pour toi**, **Séries pour toi** | classement du compte | la suite du classement, séparée par défaut (réunie : « Encore pour toi ») |
 
