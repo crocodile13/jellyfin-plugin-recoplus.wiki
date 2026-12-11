@@ -19,7 +19,7 @@ Lists are **precomputed** and served from memory: no Jellyfin page waits for Rec
 5. Every account **in parallel** (half the CPU cores by default): candidates, score, ranking, rows, outside titles and row composition.
 6. Lists written (temporary file then rename: never a half-written file).
 
-Memory is bounded everywhere (indexes, caches): a modest server does not fall over because of a computation. A failed computation leaves the previous lists in service. The Seerr exploration of a full computation lasts at most 8 minutes (exploration settings pushed to their maximums): the remaining accounts keep their titles outside the library and are explored at the next computation. A write that fails in the plugin's data folder (full disk, permissions) raises an alert; each file is written by one write at a time.
+Memory is bounded everywhere (indexes, caches): a modest server does not fall over because of a computation. A failed computation leaves the previous lists in service. The Seerr exploration of a full computation lasts at most 8 minutes (exploration settings pushed to their maximums): the remaining accounts keep their titles outside the library and are explored at the next computation. A write that fails in the plugin's data folder (full disk, permissions), whatever the file (lists, preferences, history, Seerr caches, secrets), raises an alert that names the files concerned; what Reco+ keeps stays in memory while Jellyfin runs, and the alert goes once every file is written again. Each file is written by one write at a time.
 
 ## 3. Compatibility guard
 

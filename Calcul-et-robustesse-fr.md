@@ -19,7 +19,7 @@ Les listes sont **précalculées** et servies depuis la mémoire : aucune page d
 5. Chaque compte **en parallèle** (la moitié des cœurs par défaut) : candidats, score, classement, rangées, titres hors bibliothèque et composition des rangées.
 6. Écriture des listes (fichier temporaire puis renommage : jamais de fichier à moitié écrit).
 
-Mémoire bornée partout (index, caches) : un serveur modeste ne tombe pas à cause d'un calcul. Un calcul qui échoue laisse les listes précédentes en service. L'exploration Seerr d'un calcul complet dure au plus 8 minutes (réglages d'exploration poussés à leurs maximums) : les comptes restants gardent leurs titres hors bibliothèque et sont explorés au calcul suivant. Une écriture impossible dans le dossier de données du plugin (disque plein, droits) lève une alerte ; chaque fichier n'est écrit que par une écriture à la fois.
+Mémoire bornée partout (index, caches) : un serveur modeste ne tombe pas à cause d'un calcul. Un calcul qui échoue laisse les listes précédentes en service. L'exploration Seerr d'un calcul complet dure au plus 8 minutes (réglages d'exploration poussés à leurs maximums) : les comptes restants gardent leurs titres hors bibliothèque et sont explorés au calcul suivant. Une écriture impossible dans le dossier de données du plugin (disque plein, droits), quel que soit le fichier (listes, préférences, historique, caches Seerr, secrets), lève une alerte qui nomme les fichiers concernés ; ce que Reco+ conserve reste en mémoire tant que Jellyfin tourne, et l'alerte tombe une fois chaque fichier réécrit. Chaque fichier n'est écrit que par une écriture à la fois.
 
 ## 3. Garde de compatibilité
 
