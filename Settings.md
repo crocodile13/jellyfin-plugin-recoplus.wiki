@@ -36,6 +36,8 @@ The State tab opens with a summary ("Everything works" or what to look at) and a
 
 Each box sits with what it adjusts, and the detailed settings of a box only appear at the Advanced or Expert level. Hover (or tap) the **?** next to a setting for its help and default value. A setting marked **experimental** has not yet proved its gain by a measurement: I leave it to whoever wants to try, and its bubble says why (today: diversity within each section, the "audience and rating blended" ranking, the title's origin, another version of a title already watched). Experimental settings only show with **Experimental mode**, a checkbox of the Diagnostics box (State tab) kept by the browser; hidden, a setting keeps its value. A share or a dose is set with a slider, its value shown as a percentage; a number (titles, days, votes) in a field, its unit in the label; the account list is sorted alphabetically; several free or suggested values (genres, tags, people, libraries…) go in a token field: type to search, Enter adds, × removes, a value not in the library is kept. The page uses Jellyfin's components and theme colours, and behaves as its dashboard from the keyboard: the arrow keys move between the tabs, Escape closes a help bubble. A single **Save** button stores both the settings and any secret you typed.
 
+**After an update.** The page always loads its own components. If it says they are from another version of Reco+, I reload it; if that persists, Jellyfin has not restarted yet, or a proxy in front of it (one set to keep every .js file, for example) still serves the old file: I restart Jellyfin or empty that cache.
+
 Calibration is explained in [Calibration and measurements](Calibration-and-measurements).
 
 ← Back: [Home](Home)
